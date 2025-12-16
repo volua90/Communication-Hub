@@ -4156,6 +4156,86 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:Fiducial"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "FID"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fiducial"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Fiducial Marker"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "fiducial marker"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Fiducial*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Fiducial_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Power_Protection:USBLC6-2SC6"
 			(pin_names
 				(hide yes)
@@ -14036,6 +14116,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 154.94 158.75 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 154.94 158.75 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "832b9bcb-212d-45b1-825e-9d7747055701")
 		)
@@ -14098,6 +14196,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 172.72 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 172.72 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
 			(at 172.72 269.24 0)
 			(effects
 				(font
@@ -14277,7 +14393,7 @@
 				)
 			)
 		)
-		(property "Footprint" "1_My_custom_library:SOT95P280X145-6N"
+		(property "Footprint" "my_custom_library:SOT95P280X145-6N"
 			(at 632.46 153.67 0)
 			(effects
 				(font
@@ -14382,6 +14498,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" ""
+			(at 632.46 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" ""
+			(at 632.46 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -14538,6 +14672,70 @@
 			(project ""
 				(path "/28aede8b-845c-49fd-82ad-76cc177dd5f7"
 					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 631.19 412.75 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "111543bd-3051-4efc-be5e-93499430618a")
+		(property "Reference" "FID2"
+			(at 633.73 411.4799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 633.73 414.0199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 631.19 412.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 631.19 412.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 631.19 412.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Communication Hub"
+				(path "/28aede8b-845c-49fd-82ad-76cc177dd5f7"
+					(reference "FID2")
 					(unit 1)
 				)
 			)
@@ -14727,6 +14925,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 203.2 304.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 203.2 304.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "6736aec7-08ec-4ee4-9768-9efcf45c0495")
 		)
@@ -14789,6 +15005,24 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 443.23 377.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" ""
+			(at 443.23 377.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" ""
 			(at 443.23 377.19 0)
 			(effects
 				(font
@@ -14864,6 +15098,24 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 81.28 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 81.28 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
 			(at 81.28 96.52 0)
 			(effects
 				(font
@@ -15071,6 +15323,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://kosmodrom.ua/ru/interfeys-usb/cp2102n-a02-gqfn28r.html?srsltid=AfmBOoqXucW31iNxwPYcFCfUhJmxFOXmIN03JDh9qY97EONCojJ-x4v9"
+			(at 142.24 311.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "30"
+			(at 142.24 311.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "19"
 			(uuid "4c7a6387-7ccb-42b8-a837-658c510a9b03")
 		)
@@ -15239,7 +15509,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "24eebdc2-c17d-413d-bd7c-93eef62c5e84")
 		(property "Reference" "R29"
 			(at 620.014 187.198 90)
@@ -15277,6 +15547,24 @@
 		)
 		(property "Description" "Resistor"
 			(at 622.3 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 622.3 185.42 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 622.3 185.42 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15482,6 +15770,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/product/kx-9a-24-0-mhz_199056.html"
+			(at 137.16 118.11 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "10"
+			(at 137.16 118.11 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "40bc1255-d8e6-4d77-bb8c-99ea3e6a567e")
 		)
@@ -15615,6 +15921,24 @@
 			)
 		)
 		(property "Description" "True RS-485/RS-422, 10Mbps, Slew-Rate Limited, with low-power shutdown, with receiver/driver enable, 32 receiver drive capacitity, DIP-8 and SOIC-8"
+			(at 176.53 309.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://kosmodrom.ua/ru/interfeys-rs-422-rs-485/max3485eesa.html?gad_source=1&gad_campaignid=21279505378&gbraid=0AAAAA9phgKRJgVzP4MSSCSBYujHcuJWl4&gclid=Cj0KCQiAubrJBhCbARIsAHIdxD-iRGMl0cP5EnGd_b2OkUnJl4J470hEAlquBEiQGmGXpF_HK08CoJQaAhXyEALw_wcB"
+			(at 176.53 309.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "10"
 			(at 176.53 309.88 0)
 			(effects
 				(font
@@ -15775,6 +16099,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 624.84 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 624.84 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "0bc549ec-303c-4a3e-a56b-daa2a9642827")
 		)
@@ -15845,6 +16187,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 176.53 381 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 176.53 381 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "b29c8dd6-f17d-494f-9fce-ccc6fff89da8")
 		)
@@ -15888,7 +16248,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "1_My_custom_library:DIO_PESD2CAN_215"
+		(property "Footprint" "my_custom_library:DIO_PESD2CAN_215"
 			(at 424.18 335.28 0)
 			(effects
 				(font
@@ -16024,6 +16384,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://kosmodrom.ua/ru/zahisniy-diod-supresor/pesd2can-215.html?srsltid=AfmBOophEek3vHIkTJdquvbJgmAmSFyrYefjYKXoPZLlXiIRXzFdkOYt"
+			(at 424.18 335.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "60"
+			(at 424.18 335.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -16227,6 +16605,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 147.32 133.35 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 147.32 133.35 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "3c51da65-7714-4e90-8ef2-0ccdacedca86")
 		)
@@ -16289,6 +16685,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 168.91 477.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 168.91 477.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
 			(at 168.91 477.52 0)
 			(effects
 				(font
@@ -16496,6 +16910,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 195.58 66.04 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 195.58 66.04 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "7a828120-b122-48ab-8d58-8190c1578503")
 		)
@@ -16633,6 +17065,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 158.75 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 158.75 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "dcabf011-a494-49c0-8068-64f4f163fcd3")
 		)
@@ -16714,6 +17164,70 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 631.19 422.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "43cbe509-0869-49e8-94e1-3510d4388ef8")
+		(property "Reference" "FID3"
+			(at 633.73 421.6399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 633.73 424.1799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 631.19 422.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 631.19 422.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 631.19 422.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Communication Hub"
+				(path "/28aede8b-845c-49fd-82ad-76cc177dd5f7"
+					(reference "FID3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 128.27 275.59 0)
 		(unit 1)
@@ -16759,6 +17273,24 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 128.27 275.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 128.27 275.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
 			(at 128.27 275.59 0)
 			(effects
 				(font
@@ -16829,6 +17361,24 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 417.83 346.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" ""
+			(at 417.83 346.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" ""
 			(at 417.83 346.71 0)
 			(effects
 				(font
@@ -16966,6 +17516,24 @@
 			)
 		)
 		(property "Description" "USB to UART master bridge, QFN-28"
+			(at 147.32 519.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://kosmodrom.ua/ru/interfeys-usb/cp2102n-a02-gqfn28r.html?srsltid=AfmBOoqXucW31iNxwPYcFCfUhJmxFOXmIN03JDh9qY97EONCojJ-x4v9"
+			(at 147.32 519.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "30"
 			(at 147.32 519.43 0)
 			(effects
 				(font
@@ -17125,6 +17693,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 718.82 302.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 718.82 302.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "7cb7a774-462f-4b55-b502-0090f5c290e5")
 		)
@@ -17188,6 +17774,24 @@
 			)
 		)
 		(property "Description" "RJ connector, 8P8C (8 positions 8 connected)"
+			(at 425.45 518.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/product/tj4-8p8c-kls12-138-8p8c-b-01_47342.html"
+			(at 425.45 518.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "10"
 			(at 425.45 518.16 0)
 			(effects
 				(font
@@ -17283,6 +17887,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 129.54 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 129.54 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "e1cf1246-4f5a-405c-b575-b72a2dde533a")
 		)
@@ -17345,6 +17967,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 124.46 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 124.46 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
 			(at 124.46 135.89 0)
 			(effects
 				(font
@@ -17420,6 +18060,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 638.81 130.81 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 638.81 130.81 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "59a006f0-6d83-47b2-9d2e-dddcf532e535")
 		)
@@ -17482,6 +18140,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 165.1 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 165.1 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
 			(at 165.1 64.77 0)
 			(effects
 				(font
@@ -17597,7 +18273,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "1_My_custom_library:DIO_PESD2CAN_215"
+		(property "Footprint" "my_custom_library:DIO_PESD2CAN_215"
 			(at 443.23 284.48 0)
 			(effects
 				(font
@@ -17733,6 +18409,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://kosmodrom.ua/ru/zahisniy-diod-supresor/pesd2can-215.html?srsltid=AfmBOophEek3vHIkTJdquvbJgmAmSFyrYefjYKXoPZLlXiIRXzFdkOYt"
+			(at 443.23 284.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "60"
+			(at 443.23 284.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -17874,6 +18568,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/product/usblc6-2sc6-diodna-zbirka-smd_25302.html"
+			(at 632.46 307.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "10"
+			(at 632.46 307.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "e6bd9b0a-d863-402b-a1d2-ea0791212a01")
 		)
@@ -17956,6 +18668,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 665.48 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 665.48 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "b33cdfb4-b2c3-45b1-9d77-acb5b07d9bda")
 		)
@@ -18018,6 +18748,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 130.81 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 130.81 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
 			(at 130.81 140.97 0)
 			(effects
 				(font
@@ -18133,7 +18881,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 			(at 396.24 304.8 0)
 			(effects
 				(font
@@ -18152,6 +18900,24 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 396.24 304.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://uamper.com/KLS1-2.50-02-S-2-pin-male-%D0%BA%D0%BE%D0%BD%D0%BD%D0%B5%D0%BA%D1%82%D0%BE%D1%80-%D0%BF%D0%B0%D0%BF%D0%B0-2.54"
+			(at 396.24 304.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "10"
 			(at 396.24 304.8 0)
 			(effects
 				(font
@@ -18788,7 +19554,7 @@
 				)
 			)
 		)
-		(property "Footprint" "1_My_custom_library:SOT95P280X145-6N"
+		(property "Footprint" "my_custom_library:SOT95P280X145-6N"
 			(at 697.23 303.53 0)
 			(effects
 				(font
@@ -18896,6 +19662,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" ""
+			(at 697.23 303.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" ""
+			(at 697.23 303.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "46e7ee78-dadb-4eb8-ab17-a5b2cab70411")
 		)
@@ -18970,6 +19754,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 177.8 477.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 177.8 477.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
 			(at 177.8 477.52 0)
 			(effects
 				(font
@@ -19065,7 +19867,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "73b6fe03-7fb6-4255-a41d-1930148b4a43")
 		(property "Reference" "R28"
 			(at 621.284 140.208 90)
@@ -19103,6 +19905,24 @@
 		)
 		(property "Description" "Resistor"
 			(at 623.57 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 623.57 138.43 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 623.57 138.43 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19245,6 +20065,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 469.9 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 469.9 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "bed03f3b-759c-4153-9ede-777567415844")
 		)
@@ -19307,6 +20145,24 @@
 			)
 		)
 		(property "Description" "USB 2.0 Hi-Speed Hub Controller"
+			(at 179.07 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://kosmodrom.ua/ru/interfeys-usb/usb2514b-aezc-tr.html?gad_source=1&gad_campaignid=21279505378&gbraid=0AAAAA9phgKRJgVzP4MSSCSBYujHcuJWl4&gclid=Cj0KCQiAubrJBhCbARIsAHIdxD8GAYUg8c2SyF90EO-GlWGbUqH5qmt5LH7oCt6NGvl0Jog7KKeEPjcaAp5QEALw_wcB"
+			(at 179.07 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "10"
 			(at 179.07 113.03 0)
 			(effects
 				(font
@@ -19463,7 +20319,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "1_My_custom_library:DIO_PESD2CAN_215"
+		(property "Footprint" "my_custom_library:DIO_PESD2CAN_215"
 			(at 417.83 314.96 0)
 			(effects
 				(font
@@ -19602,6 +20458,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://kosmodrom.ua/ru/zahisniy-diod-supresor/pesd2can-215.html?srsltid=AfmBOophEek3vHIkTJdquvbJgmAmSFyrYefjYKXoPZLlXiIRXzFdkOYt"
+			(at 417.83 314.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "60"
+			(at 417.83 314.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "56e26f08-4232-445c-a8f0-80c817363717")
 		)
@@ -19671,6 +20545,24 @@
 			)
 		)
 		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+			(at 118.11 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/product/usblc6-2sc6-diodna-zbirka-smd_25302.html"
+			(at 118.11 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "10"
 			(at 118.11 81.28 0)
 			(effects
 				(font
@@ -19753,6 +20645,24 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 419.1 288.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://uamper.com/%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D1%82%D0%B8%D0%BF%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F/%D0%BC%D0%B0%D0%BA%D0%B5%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/%D0%9A%D0%BE%D0%BD%D0%BD%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D1%8B?product_id=530"
+			(at 419.1 288.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "320"
 			(at 419.1 288.29 0)
 			(effects
 				(font
@@ -19964,6 +20874,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 195.58 59.69 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 195.58 59.69 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "5282d590-f706-461f-8582-7f96b10d34ee")
 		)
@@ -20072,7 +21000,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "1_My_custom_library:DIO_PESD2CAN_215"
+		(property "Footprint" "my_custom_library:DIO_PESD2CAN_215"
 			(at 450.85 363.22 0)
 			(effects
 				(font
@@ -20208,6 +21136,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://kosmodrom.ua/ru/zahisniy-diod-supresor/pesd2can-215.html?srsltid=AfmBOophEek3vHIkTJdquvbJgmAmSFyrYefjYKXoPZLlXiIRXzFdkOYt"
+			(at 450.85 363.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "60"
+			(at 450.85 363.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -20411,6 +21357,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 147.32 138.43 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 147.32 138.43 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "b9e9dfcb-be69-409a-8e56-b60d7068ad1a")
 		)
@@ -20538,6 +21502,24 @@
 			)
 		)
 		(property "Description" "USB to UART master bridge, QFN-28"
+			(at 146.05 422.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://kosmodrom.ua/ru/interfeys-usb/cp2102n-a02-gqfn28r.html?srsltid=AfmBOoqXucW31iNxwPYcFCfUhJmxFOXmIN03JDh9qY97EONCojJ-x4v9"
+			(at 146.05 422.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "30"
 			(at 146.05 422.91 0)
 			(effects
 				(font
@@ -20697,6 +21679,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 668.02 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 668.02 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "a97be842-ec58-4368-8735-c4a0afb3a3c5")
 		)
@@ -20759,6 +21759,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 214.63 290.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 214.63 290.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
 			(at 214.63 290.83 0)
 			(effects
 				(font
@@ -20830,6 +21848,24 @@
 			)
 		)
 		(property "Description" "RJ connector, 8P8C (8 positions 8 connected)"
+			(at 425.45 491.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/product/tj4-8p8c-kls12-138-8p8c-b-01_47342.html"
+			(at 425.45 491.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "10"
 			(at 425.45 491.49 0)
 			(effects
 				(font
@@ -20926,6 +21962,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/product/hnizdo-usb-a-usba-1j-kls1-181a-w_63041.html"
+			(at 673.1 307.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "10"
+			(at 673.1 307.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "c12b677b-e130-4b5f-825b-deace0d9813c")
 		)
@@ -21005,6 +22059,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" ""
+			(at 416.56 415.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" ""
+			(at 416.56 415.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "1a7e2246-28f2-407a-a4c8-9bf76f6d528e")
 		)
@@ -21050,7 +22122,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "1_My_custom_library:DIO_PESD2CAN_215"
+		(property "Footprint" "my_custom_library:DIO_PESD2CAN_215"
 			(at 441.96 411.48 0)
 			(effects
 				(font
@@ -21186,6 +22258,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://kosmodrom.ua/ru/zahisniy-diod-supresor/pesd2can-215.html?srsltid=AfmBOophEek3vHIkTJdquvbJgmAmSFyrYefjYKXoPZLlXiIRXzFdkOYt"
+			(at 441.96 411.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "60"
+			(at 441.96 411.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -21455,6 +22545,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 111.76 90.17 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 111.76 90.17 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "6658d36d-ced8-47b3-a0ff-f5d6d47109c2")
 		)
@@ -21517,6 +22625,24 @@
 			)
 		)
 		(property "Description" "Full duplex RS-485/RS-422, 2.5 Mbps, ±15kV electro-static discharge (ESD) protection, no slew-rate limited, no low-power shutdown, no with receiver/driver enable, 32 receiver drive capability, -40 to +85 degree Celsius, DIP-8 and SOIC-8"
+			(at 180.34 422.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://prom.ua/ua/p2817898013-mikroshema-max490csa-so8.html"
+			(at 180.34 422.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "10"
 			(at 180.34 422.91 0)
 			(effects
 				(font
@@ -21604,6 +22730,24 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 207.01 416.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 207.01 416.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
 			(at 207.01 416.56 0)
 			(effects
 				(font
@@ -21746,6 +22890,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 203.2 292.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 203.2 292.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "2f0d6c80-fa04-40f0-bc9d-006c8495524d")
 		)
@@ -21806,6 +22968,24 @@
 			)
 		)
 		(property "Description" "USB Type B connector"
+			(at 93.98 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/product/hnizdo-usb-b-usbb-1j-kls1-151-w_63039.html"
+			(at 93.98 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "10"
 			(at 93.98 81.28 0)
 			(effects
 				(font
@@ -21885,6 +23065,24 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 195.58 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 195.58 53.34 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 195.58 53.34 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22065,7 +23263,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "1_My_custom_library:DIO_PESD2CAN_215"
+		(property "Footprint" "my_custom_library:DIO_PESD2CAN_215"
 			(at 450.85 393.7 0)
 			(effects
 				(font
@@ -22204,6 +23402,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://kosmodrom.ua/ru/zahisniy-diod-supresor/pesd2can-215.html?srsltid=AfmBOophEek3vHIkTJdquvbJgmAmSFyrYefjYKXoPZLlXiIRXzFdkOYt"
+			(at 450.85 393.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "60"
+			(at 450.85 393.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "64fb6dd5-df01-4e5e-95b5-559e6eb80c16")
 		)
@@ -22305,7 +23521,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "`120"
+		(property "Value" "120"
 			(at 208.534 430.53 0)
 			(effects
 				(font
@@ -22333,6 +23549,24 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 207.01 429.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 207.01 429.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
 			(at 207.01 429.26 0)
 			(effects
 				(font
@@ -22540,6 +23774,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 115.57 113.03 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 115.57 113.03 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "98593b62-7ebc-4883-9810-dc3c97f3cd04")
 		)
@@ -22607,6 +23859,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 147.32 135.89 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 147.32 135.89 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "17088f3c-7ae4-40af-a815-19d6ef0023a1")
 		)
@@ -22629,7 +23899,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "aa357154-f021-487c-ad24-f3513e6b92c7")
 		(property "Reference" "R26"
 			(at 670.814 292.608 90)
@@ -22667,6 +23937,24 @@
 		)
 		(property "Description" "Resistor"
 			(at 673.1 290.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 673.1 290.83 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 673.1 290.83 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22873,6 +24161,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 125.73 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 125.73 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "987ae6ad-54a4-4b47-a3c6-e88cb161447a")
 		)
@@ -22934,6 +24240,24 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 132.08 387.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 132.08 387.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
 			(at 132.08 387.35 0)
 			(effects
 				(font
@@ -23207,6 +24531,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 665.48 205.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 665.48 205.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "039e7476-cc21-4bd9-8f16-7af3bb99595f")
 		)
@@ -23342,6 +24684,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 81.28 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 81.28 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "72ae203c-b320-464c-bd28-0b8f3a73c0c1")
 		)
@@ -23364,7 +24724,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "b4a355c1-d963-4f2a-8f37-ffac0866fccb")
 		(property "Reference" "R27"
 			(at 621.284 90.678 90)
@@ -23402,6 +24762,24 @@
 		)
 		(property "Description" "Resistor"
 			(at 623.57 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 623.57 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 623.57 88.9 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23471,6 +24849,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 163.83 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 163.83 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
 			(at 163.83 269.24 0)
 			(effects
 				(font
@@ -23549,6 +24945,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/product/22uf-10v-e5r-4x5mm-e5r220m10b-hitano-elektrolitychnyi-kondensator_4287.html"
+			(at 499.11 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "60"
+			(at 499.11 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "5d2ec2b5-1ec1-409a-9140-5c4727f5c09c")
 		)
@@ -23610,6 +25024,24 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 624.84 207.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 624.84 207.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
 			(at 624.84 207.01 0)
 			(effects
 				(font
@@ -23687,6 +25119,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" ""
+			(at 397.51 316.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" ""
+			(at 397.51 316.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "91e9439d-3581-40f1-bd65-1ae3629f7adb")
 		)
@@ -23748,6 +25198,24 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 624.84 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 624.84 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
 			(at 624.84 106.68 0)
 			(effects
 				(font
@@ -23891,6 +25359,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 203.2 314.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 203.2 314.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "60fbd6f3-7d64-4124-b050-6847bfcbf51c")
 		)
@@ -23951,6 +25437,24 @@
 			)
 		)
 		(property "Description" "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
+			(at 481.33 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/search?q=AMS1117%203.3"
+			(at 481.33 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "10"
 			(at 481.33 83.82 0)
 			(effects
 				(font
@@ -24031,6 +25535,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 115.57 123.19 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 115.57 123.19 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "6164666b-02c9-482a-886a-322fc1d86cf2")
 		)
@@ -24093,6 +25615,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 139.7 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 139.7 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
 			(at 139.7 64.77 0)
 			(effects
 				(font
@@ -24207,7 +25747,7 @@
 				)
 			)
 		)
-		(property "Footprint" "1_My_custom_library:SOT95P280X145-6N"
+		(property "Footprint" "my_custom_library:SOT95P280X145-6N"
 			(at 632.46 104.14 0)
 			(effects
 				(font
@@ -24315,6 +25855,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" ""
+			(at 632.46 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" ""
+			(at 632.46 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "5e2b5c7d-21fe-4f47-a7eb-b972d3c7948b")
 		)
@@ -24396,6 +25954,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 133.35 483.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 133.35 483.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "927b8e49-e323-489b-bcaf-4faf0d63e588")
 		)
@@ -24466,6 +26042,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 146.05 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 146.05 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "f713bbc7-0fca-4fca-af39-ef2f1cfca3dc")
 		)
@@ -24476,6 +26070,70 @@
 			(project "Communication Hub"
 				(path "/28aede8b-845c-49fd-82ad-76cc177dd5f7"
 					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 647.7 412.75 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ce1ceccb-5675-41d8-9478-7f4d2bb2196e")
+		(property "Reference" "FID1"
+			(at 650.24 411.4799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 650.24 414.0199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 647.7 412.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 647.7 412.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 647.7 412.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project ""
+				(path "/28aede8b-845c-49fd-82ad-76cc177dd5f7"
+					(reference "FID1")
 					(unit 1)
 				)
 			)
@@ -24731,6 +26389,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 114.3 68.58 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 114.3 68.58 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "aba822c2-4420-4884-9c1d-06067cdb1089")
 		)
@@ -24791,6 +26467,24 @@
 		)
 		(property "Description" "Resistor"
 			(at 146.05 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 146.05 110.49 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 146.05 110.49 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24861,6 +26555,24 @@
 			)
 		)
 		(property "Description" "RJ connector, 8P8C (8 positions 8 connected)"
+			(at 425.45 544.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/product/tj4-8p8c-kls12-138-8p8c-b-01_47342.html"
+			(at 425.45 544.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "10"
 			(at 425.45 544.83 0)
 			(effects
 				(font
@@ -24957,6 +26669,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 490.22 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 490.22 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "2d257ea8-fcf5-4a35-8cee-54523d826c56")
 		)
@@ -25017,6 +26747,24 @@
 		)
 		(property "Description" "Resistor"
 			(at 638.81 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 638.81 184.15 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 638.81 184.15 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25094,6 +26842,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/product/10uf-16v-e5r-4x5mm-e5r100m16b-hitano-elektrolitychnyi-kondensator-2000sht-up_15880.html"
+			(at 461.01 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "60"
+			(at 461.01 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "3e4b41dd-3403-43ed-910e-2bdd92a17091")
 		)
@@ -25156,6 +26922,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 170.18 381 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 170.18 381 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
 			(at 170.18 381 0)
 			(effects
 				(font
@@ -25366,6 +27150,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 116.84 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 116.84 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "214fc647-b0d6-4c8a-89ef-95c246917ef4")
 		)
@@ -25426,6 +27228,24 @@
 		)
 		(property "Description" "Resistor"
 			(at 638.81 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 638.81 82.55 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 638.81 82.55 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25539,7 +27359,7 @@
 				)
 			)
 		)
-		(property "Footprint" "1_My_custom_library:SOT95P280X145-6N"
+		(property "Footprint" "my_custom_library:SOT95P280X145-6N"
 			(at 632.46 204.47 0)
 			(effects
 				(font
@@ -25647,6 +27467,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" ""
+			(at 632.46 204.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" ""
+			(at 632.46 204.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "b44d35cb-78e5-4d77-b7ff-5e7066cff7b3")
 		)
@@ -25728,6 +27566,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 684.53 306.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 684.53 306.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "13be7a8b-f86f-48a7-8f7a-f9d514074d01")
 		)
@@ -25788,6 +27644,24 @@
 		)
 		(property "Description" "Resistor"
 			(at 703.58 285.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/smd-rezystory/554"
+			(at 703.58 285.75 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 703.58 285.75 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25932,6 +27806,24 @@
 				(hide yes)
 			)
 		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 152.4 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
+			(at 152.4 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "6c98700c-c401-4726-9028-8b3f995f292f")
 		)
@@ -25994,6 +27886,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 138.43 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Where to buy" "https://www.rcscomponents.kiev.ua/catalog/keramichni-smd-kondensatory/71"
+			(at 138.43 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity to buy" "100"
 			(at 138.43 140.97 0)
 			(effects
 				(font
